@@ -20,3 +20,5 @@ CREATE TABLE orders (
 
 -- Index foreign keys for faster joins
 CREATE INDEX idx_orders_user_id ON orders(user_id);
+
+Hi this is venkat
